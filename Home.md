@@ -1,0 +1,47 @@
+Welcome to the delta wiki!
+
+[What is Delta](https://docs.databricks.com/en/introduction/delta-comparison.html)
+
+# [Delta Lake](https://delta.io/)
+Github [org](https://github.com/delta-io), [major repos](https://github.com/delta-io/delta)
+
+open-source data management for the lakehouse
+
+- Adding an ACID transactional storage layer on top of object storage
+- data versioning, rollback
+- handle both batch and streaming data in a unified way
+- provide table abstraction for SQL and DataFrame API
+
+Donoted Linux Foundation
+- [LF announcement](https://www.linuxfoundation.org/press/press-release/the-delta-lake-project-turns-to-linux-foundation-to-become-the-open-standard-for-data-lakes)
+- [Databricks annoucement](https://www.databricks.com/blog/2019/10/16/delta-lake-now-hosted-by-the-linux-foundation-to-become-the-open-standard-for-data-lakes.html)
+- it was launch in October 2017
+- from Databricks, by Oct 2019
+
+## DeltaLogs
+[Delta Lake transaction Log](https://github.com/delta-io/delta/blob/master/PROTOCOL.md)
+- **Table Ledger**: single source of truth trackcing table changes
+- guarantees atomicity of [Delta Lake](#delta-lake)
+
+## Delta Table
+- a feature of [Delta Lake](#delta-lake)
+- Stored in the Delta Lake format
+
+## Delta engine
+A query optimizer for [Delta Lake](#delta-lake)
+- Proprietary to Databricks
+- for performance of Spark SQL, Databricks SQL and Dataframe operations
+- apply [push down](https://github.com/davidkhala/data-integration/wiki/push-down) design
+
+# Delta Live Tables (DLT): Data pipeline framework
+DLT is not a table
+- It manage the data flow, task orchestration, **data quality and error handling**
+- It offers declarative pipeline development
+- It contains pipeline, the main unit of execution
+- It manages many [Delta tables](#delta-table)
+- proprietary to Databricks
+
+
+# Delta Sharing
+An open protocol for secure data sharing
+
