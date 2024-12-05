@@ -24,8 +24,8 @@ Donoted Linux Foundation
 - guarantees atomicity of [Delta Lake](#delta-lake)
 
 ## Delta Table
-- a feature of [Delta Lake](#delta-lake)
-- Stored in the Delta Lake format
+Delta Table: (in general) the table in [Delta Lake](#delta-lake)
+
 
 ## Delta engine
 A query optimizer for [Delta Lake](#delta-lake)
