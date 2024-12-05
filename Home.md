@@ -24,7 +24,8 @@ Donoted Linux Foundation
 - guarantees atomicity of [Delta Lake](#delta-lake)
 
 ## Delta Table
-Delta Table: (in general) the table in [Delta Lake](#delta-lake)
+The table in [Delta Lake](#delta-lake)
+- [Doc: Create a Delta table](https://docs.delta.io/latest/quick-start.html#create-a-table)
 
 
 ## Delta engine
