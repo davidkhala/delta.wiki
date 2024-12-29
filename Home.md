@@ -10,9 +10,9 @@ open-source data management for the lakehouse
 - Adding an ACID transactional storage layer on top of object storage
 - data versioning, rollback
 - handle both batch and streaming data in a unified way
-- provide table abstraction for SQL and DataFrame API
 
-Donoted Linux Foundation
+
+Donoted to Linux Foundation
 - [LF announcement](https://www.linuxfoundation.org/press/press-release/the-delta-lake-project-turns-to-linux-foundation-to-become-the-open-standard-for-data-lakes)
 - [Databricks annoucement](https://www.databricks.com/blog/2019/10/16/delta-lake-now-hosted-by-the-linux-foundation-to-become-the-open-standard-for-data-lakes.html)
 - it was launch in October 2017
