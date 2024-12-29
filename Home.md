@@ -22,6 +22,7 @@ Donoted to Linux Foundation
 [Delta Lake transaction Log](https://github.com/delta-io/delta/blob/master/PROTOCOL.md)
 - **Table Ledger**: single source of truth trackcing table changes
 - guarantees atomicity of [Delta Lake](#delta-lake)
+- transaction details are logged in JSON format.
 
 ## Delta Table
 The table in [Delta Lake](#delta-lake)
