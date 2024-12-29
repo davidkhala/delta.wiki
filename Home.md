@@ -8,7 +8,7 @@ Github [org](https://github.com/delta-io), [major repos](https://github.com/delt
 open-source data management for the lakehouse
 
 - Adding an ACID transactional storage layer on top of object storage
-- data versioning, rollback
+- data versioning and time travel(e.g. rollback)
 - handle both batch and streaming data in a unified way
 
 
