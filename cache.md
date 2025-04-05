@@ -1,0 +1,6 @@
+- 独立于Apache Spark cache (`df.cache()`)
+- 其核心理念与Apache Spark cache相同，但实现方式不同
+  - 基于磁盘的，而不是基于内存的
+- 自动进行缓存，也支持显式指定
+- 可以只缓存表的一部分
+- 只支持parquet文件
