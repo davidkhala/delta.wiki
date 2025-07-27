@@ -14,3 +14,8 @@ Donoted to Linux Foundation
 - Donated from Databricks, by Oct 2019
   - [LF announcement](https://www.linuxfoundation.org/press/press-release/the-delta-lake-project-turns-to-linux-foundation-to-become-the-open-standard-for-data-lakes)
   - [Databricks annoucement](https://www.databricks.com/blog/2019/10/16/delta-lake-now-hosted-by-the-linux-foundation-to-become-the-open-standard-for-data-lakes.html)
+
+## Runtime
+option 1: runs on top of existing data lake
+
+option 2: runs on top of Apache Spark
