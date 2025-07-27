@@ -19,3 +19,9 @@ Donoted to Linux Foundation
 option 1: runs on top of existing data lake
 
 option 2: runs on top of Apache Spark
+
+
+## ACID
+concurrently multi-writes: Delta Lake supports multiple writes simultaneously
+- Delta Lake does **locking** to make sure that queries writing to a table from multiple requester at the same time won’t corrupt the table.
+
