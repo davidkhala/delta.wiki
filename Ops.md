@@ -14,3 +14,15 @@
 # Time travel
 [Docs: Azure Databricks](https://learn.microsoft.com/en-us/azure/databricks/delta/history#query-an-older-snapshot-of-a-table-time-travel)
 - Similar to Query an older snapshot of a table
+
+# `DROP FEATURE`
+```sql
+ALTER TABLE <table-name> DROP FEATURE <feature-name> [TRUNCATE HISTORY]
+```
+<feature-name> is one of
+- typeWidening
+- columnMapping
+- deletionVectors
+- v2Checkpoint
+- checkConstraints
+- vacuumProtocolCheck
