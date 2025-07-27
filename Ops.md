@@ -12,5 +12,5 @@
 - start with `_`, including `_delta_log`
 
 # Time travel
-[Docs: Azure Databricks]https://learn.microsoft.com/en-us/azure/databricks/delta/history#query-an-older-snapshot-of-a-table-time-travel
+[Docs: Azure Databricks](https://learn.microsoft.com/en-us/azure/databricks/delta/history#query-an-older-snapshot-of-a-table-time-travel)
 - Similar to Query an older snapshot of a table
