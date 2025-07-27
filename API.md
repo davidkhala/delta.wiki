@@ -11,3 +11,5 @@ API Docs
 ## Delta Rust
 [Crate `deltalake`](https://docs.rs/deltalake/latest/deltalake/)
 
+# [Delta Transaction Protocol](https://github.com/delta-io/delta/blob/master/PROTOCOL.md)
+Databricks Runtime, Spark Delta Connector and 3rd party implementation must be strictly compliant to Delta Transaction Protocol
