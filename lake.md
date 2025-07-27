@@ -7,9 +7,10 @@ open-source data management for the lakehouse
 - data versioning and time travel(e.g. rollback)
 - handle both batch and streaming data in a unified way
 
+## History
 
 Donoted to Linux Foundation
-- [LF announcement](https://www.linuxfoundation.org/press/press-release/the-delta-lake-project-turns-to-linux-foundation-to-become-the-open-standard-for-data-lakes)
-- [Databricks annoucement](https://www.databricks.com/blog/2019/10/16/delta-lake-now-hosted-by-the-linux-foundation-to-become-the-open-standard-for-data-lakes.html)
-- it was launch in October 2017
-- from Databricks, by Oct 2019
+- it originates in October 2017
+- Donated from Databricks, by Oct 2019
+  - [LF announcement](https://www.linuxfoundation.org/press/press-release/the-delta-lake-project-turns-to-linux-foundation-to-become-the-open-standard-for-data-lakes)
+  - [Databricks annoucement](https://www.databricks.com/blog/2019/10/16/delta-lake-now-hosted-by-the-linux-foundation-to-become-the-open-standard-for-data-lakes.html)
